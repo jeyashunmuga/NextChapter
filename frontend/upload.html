@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Book | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="navbar"><div class="container nav-inner"><a class="brand" href="dashboard.html"><img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo"><span>NextChapter</span></a><div class="nav-links" id="mainNav"></div></div></nav>
+    <section class="container section">
+      <h1 class="section-title">Upload Book</h1>
+      <form id="bookForm" class="card form">
+        <div class="form-row">
+          <label>Book Name<input id="title" type="text" required></label>
+          <label>Author<input id="author" type="text" required></label>
+        </div>
+        <div class="form-row">
+          <label>Subject<input id="subject" type="text" required></label>
+          <label>Department<input id="department" type="text" required></label>
+        </div>
+        <div class="form-row">
+          <label>Semester<input id="semester" type="number" min="1" max="8" required></label>
+          <label>Price<input id="price" type="number" min="0" required></label>
+        </div>
+        <label>Condition<select id="condition" required><option value="">Select</option><option>Like New</option><option>Good</option><option>Fair</option></select></label>
+        <label>Description<textarea id="description" required></textarea></label>
+        <label>Book Image<input id="bookImage" type="file" accept="image/*" required></label>
+        <button class="button" type="submit">Upload Book</button>
+        <p id="uploadMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="js/upload.js"></script>
+</body>
+</html>

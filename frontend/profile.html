@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="navbar"><div class="container nav-inner"><a class="brand" href="dashboard.html"><img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo"><span>NextChapter</span></a><div class="nav-links" id="mainNav"></div></div></nav>
+    <section class="container section">
+      <h1 class="section-title">Profile Setup</h1>
+      <div class="split">
+        <section class="card">
+          <div class="profile-header">
+            <img id="profilePreview" class="profile-photo" src="assets/images/bookshelf.svg" alt="Profile preview">
+            <div>
+              <h2 id="profileName">Complete your profile</h2>
+              <p class="muted" id="profileEmail"></p>
+            </div>
+          </div>
+          <div class="profile-stats">
+            <div class="stat"><strong id="booksSold">0</strong><span>Books Sold</span></div>
+            <div class="stat"><strong id="booksBought">0</strong><span>Books Bought</span></div>
+            <div class="stat"><strong id="averageRating">0</strong><span>Average Rating</span></div>
+          </div>
+        </section>
+
+        <form id="profileForm" class="card form">
+          <label>Profile Picture
+            <input id="profileImage" type="file" accept="image/*">
+          </label>
+          <label>Full Name<input id="name" type="text" required></label>
+          <label>Register Number<input id="registerNumber" type="text" required></label>
+          <div class="form-row">
+            <label>Department<input id="department" type="text" required></label>
+            <label>Year<select id="year" required><option value="">Select</option><option>I</option><option>II</option><option>III</option><option>IV</option></select></label>
+          </div>
+          <label>Phone Number<input id="phone" type="tel" required></label>
+          <button class="button" type="submit">Save Profile</button>
+          <p id="profileMessage" class="message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

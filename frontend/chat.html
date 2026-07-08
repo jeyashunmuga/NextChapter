@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chats | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="navbar"><div class="container nav-inner"><a class="brand" href="dashboard.html"><img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo"><span>NextChapter</span></a><div class="nav-links" id="mainNav"></div></div></nav>
+    <section class="container section">
+      <h1 class="section-title">Chats</h1>
+      <div class="chat-layout">
+        <aside class="card">
+          <h2>Accepted Requests</h2>
+          <div id="chatList" class="chat-list"></div>
+        </aside>
+        <section class="card">
+          <h2 id="chatTitle">Select a chat</h2>
+          <div id="messages" class="messages"></div>
+          <form id="chatForm" class="chat-form hidden">
+            <input id="messageText" type="text" placeholder="Type meeting place or time" required>
+            <button class="button" type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+      <p id="chatMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script type="module" src="js/chat.js"></script>
+</body>
+</html>

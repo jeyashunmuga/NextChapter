@@ -1,0 +1,64 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function collegeUser() {
+      return signedIn()
+        && request.auth.token.email.matches('.*@student\\.tce\\.edu$')
+        && request.auth.token.email_verified == true;
+    }
+
+    match /users/{userId} {
+      allow read: if collegeUser();
+      allow create: if collegeUser() && request.auth.uid == userId;
+      allow update: if collegeUser() && (
+        request.auth.uid == userId ||
+        request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['rating', 'ratingCount', 'booksSold', 'booksBought'])
+      );
+    }
+
+    match /books/{bookId} {
+      allow read: if collegeUser();
+      allow create: if collegeUser() && request.resource.data.sellerId == request.auth.uid;
+      allow update: if collegeUser() && (
+        resource.data.sellerId == request.auth.uid ||
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+      );
+      allow delete: if collegeUser() && resource.data.sellerId == request.auth.uid;
+    }
+
+    match /requests/{requestId} {
+      allow read: if collegeUser()
+        && (resource.data.buyerId == request.auth.uid || resource.data.sellerId == request.auth.uid);
+      allow create: if collegeUser() && request.resource.data.buyerId == request.auth.uid;
+      allow update: if collegeUser()
+        && (resource.data.buyerId == request.auth.uid || resource.data.sellerId == request.auth.uid);
+    }
+
+    match /chats/{chatId} {
+      allow read: if collegeUser()
+        && (resource.data.buyerId == request.auth.uid || resource.data.sellerId == request.auth.uid);
+      allow create: if collegeUser()
+        && (request.resource.data.buyerId == request.auth.uid || request.resource.data.sellerId == request.auth.uid);
+      allow update: if false;
+
+      match /messages/{messageId} {
+        allow read, create: if collegeUser()
+          && (
+            get(/databases/$(database)/documents/chats/$(chatId)).data.buyerId == request.auth.uid ||
+            get(/databases/$(database)/documents/chats/$(chatId)).data.sellerId == request.auth.uid
+          );
+      }
+    }
+
+    match /ratings/{ratingId} {
+      allow read: if collegeUser();
+      allow create: if collegeUser() && request.resource.data.fromUser == request.auth.uid;
+    }
+  }
+}

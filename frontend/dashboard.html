@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="dashboard.html">
+          <img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo">
+          <span>NextChapter</span>
+        </a>
+        <div class="nav-links" id="mainNav"></div>
+      </div>
+    </nav>
+
+    <section class="container welcome">
+      <h1 id="welcomeText">Welcome</h1>
+      <p class="muted">Manage books, requests, chats, and your profile.</p>
+    </section>
+
+    <section class="container section">
+      <div class="grid">
+        <a class="card dashboard-card" href="browse.html"><h2>Browse Books</h2><p class="muted">Find available academic books.</p></a>
+        <a class="card dashboard-card" href="upload.html"><h2>Upload Book</h2><p class="muted">List a book for another student.</p></a>
+        <a class="card dashboard-card" href="mybooks.html"><h2>My Books</h2><p class="muted">Edit and track uploaded books.</p></a>
+        <a class="card dashboard-card" href="requests.html"><h2>My Requests</h2><p class="muted">View sent and received requests.</p></a>
+        <a class="card dashboard-card" href="chat.html"><h2>Chats</h2><p class="muted">Message after a request is accepted.</p></a>
+        <a class="card dashboard-card" href="profile.html"><h2>Profile</h2><p class="muted">Update details and view ratings.</p></a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Firebase cache and logs
+.firebase/
+*-debug.log
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/

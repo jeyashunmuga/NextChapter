@@ -1,0 +1,18 @@
+.welcome {
+  padding: 28px 0 8px;
+}
+
+.welcome h1 {
+  margin: 0;
+}
+
+.dashboard-card {
+  min-height: 150px;
+  display: grid;
+  align-content: space-between;
+}
+
+.dashboard-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}

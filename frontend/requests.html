@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Requests | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/books.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="navbar"><div class="container nav-inner"><a class="brand" href="dashboard.html"><img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo"><span>NextChapter</span></a><div class="nav-links" id="mainNav"></div></div></nav>
+    <section class="container section">
+      <h1 class="section-title">Requests</h1>
+      <div class="split">
+        <section id="sentSection">
+          <h2>Requests I Made</h2>
+          <div id="sentRequests" class="grid"></div>
+        </section>
+        <section id="receivedSection">
+          <h2>Requests I Received</h2>
+          <div id="receivedRequests" class="grid"></div>
+        </section>
+      </div>
+      <p id="requestMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script type="module" src="js/requests.js"></script>
+</body>
+</html>

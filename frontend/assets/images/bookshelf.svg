@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <rect width="900" height="650" fill="#f8fafc"/>
+  <rect x="80" y="120" width="740" height="390" rx="8" fill="#ffffff" stroke="#dbeafe" stroke-width="6"/>
+  <g transform="translate(130 165)">
+    <rect x="0" y="80" width="620" height="16" rx="4" fill="#93c5fd"/>
+    <rect x="0" y="235" width="620" height="16" rx="4" fill="#93c5fd"/>
+    <rect x="20" y="0" width="42" height="80" rx="5" fill="#1f6feb"/>
+    <rect x="70" y="20" width="38" height="60" rx="5" fill="#22c55e"/>
+    <rect x="116" y="6" width="48" height="74" rx="5" fill="#f97316"/>
+    <rect x="178" y="14" width="36" height="66" rx="5" fill="#0ea5e9"/>
+    <rect x="230" y="2" width="54" height="78" rx="5" fill="#ef4444"/>
+    <rect x="306" y="24" width="210" height="56" rx="8" fill="#e8f0fe"/>
+    <rect x="44" y="112" width="44" height="123" rx="5" fill="#0ea5e9"/>
+    <rect x="96" y="96" width="36" height="139" rx="5" fill="#1f6feb"/>
+    <rect x="142" y="126" width="52" height="109" rx="5" fill="#22c55e"/>
+    <rect x="210" y="106" width="40" height="129" rx="5" fill="#f97316"/>
+    <rect x="270" y="116" width="260" height="119" rx="10" fill="#f1f5f9"/>
+  </g>
+  <circle cx="700" cy="170" r="44" fill="#dbeafe"/>
+  <text x="450" y="575" text-anchor="middle" font-family="Arial" font-size="46" font-weight="700" fill="#1f6feb">NextChapter</text>
+</svg>

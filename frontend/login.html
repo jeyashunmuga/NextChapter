@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="card auth-card">
+      <h1 style="display:flex;align-items:center;justify-content:center;gap:10px;">
+        <img class="brand-logo" src="assets/images/tce-logo.png" alt="NextChapter logo">
+        <span>NextChapter</span>
+      </h1>
+      <p class="muted">Use your @student.tce.edu email address.</p>
+      <p class="muted">After signup, verify your college inbox before using the app.</p>
+
+      <div class="auth-tabs">
+        <button id="loginTab" class="active" type="button">Login</button>
+        <button id="signupTab" type="button">Sign Up</button>
+      </div>
+
+      <form id="authForm" class="form">
+        <label>Email
+          <input id="email" type="email" placeholder="name@student.tce.edu" required>
+        </label>
+        <label>Password
+          <input id="password" type="password" minlength="6" required>
+        </label>
+        <button id="authButton" class="button full" type="submit">Login</button>
+        <p id="authMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

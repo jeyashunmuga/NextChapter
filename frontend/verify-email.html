@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify Email | NextChapter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="card auth-card">
+      <h1>Verify Email</h1>
+      <p class="muted">We sent a verification link to your college email address.</p>
+      <p id="emailText"></p>
+
+      <div class="form">
+        <button id="checkButton" class="button" type="button">I Verified My Email</button>
+        <button id="resendButton" class="button secondary" type="button">Resend Verification Link</button>
+        <button id="logoutButton" class="button danger" type="button">Logout</button>
+        <p id="verifyMessage" class="message"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/verify-email.js"></script>
+</body>
+</html>
